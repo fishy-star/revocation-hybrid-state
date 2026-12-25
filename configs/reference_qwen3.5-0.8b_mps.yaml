@@ -1,0 +1,10 @@
+# Config for running the UNMODIFIED reference repo (_reference/split-prefill/run.py)
+# on the same model/dtype/device as configs/mac_dev.yaml. Keys follow the reference's
+# ModelConfig schema; no reference code is changed.
+name: qwen3.5-0.8b-mps-reference
+hf_id: Qwen/Qwen3.5-0.8B
+dtype: float32
+device_map: mps
+trust_remote_code: false
+query_feed: tokenwise
+notes: "Smallest Qwen3.5 hybrid, fp32 on Apple MPS, for the Stage 1 French comparison."

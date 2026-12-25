@@ -1,0 +1,9 @@
+mode: mac_dev
+name: qwen3.5-0.8b-mps
+hf_id: Qwen/Qwen3.5-0.8B
+device: mps
+dtype: float32
+query_feed: tokenwise
+trust_remote_code: false
+max_new_tokens: 150
+seed: 42

@@ -1,0 +1,57 @@
+# Python environments and caches
+.venv*/
+venv/
+env/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# OS / editor / local tool settings
+.DS_Store
+.vscode/
+.idea/
+.claude/
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+*token*.txt
+.huggingface/
+
+# Model weights, checkpoints, cache dumps and local model caches
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+*.npy
+*.npz
+.cache/
+hf_cache/
+models/
+checkpoints/
+wandb/
+
+# Third-party reference code: clone it locally (see README), do not vendor
+/_reference/
+
+# Console and debug logs (one contains absolute local paths)
+*.log
+results/logs/*faulthandler*
+
+# Stage 1 jailbreak outputs: never publish, even as 100-character previews
+results/*/template_selection/
+results/*/main/

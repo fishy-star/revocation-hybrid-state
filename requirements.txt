@@ -1,0 +1,22 @@
+# Python 3.12.13 (.venv312). Pins follow _reference/split-prefill/uv.lock except
+# transformers: the lock's 5.16.1 stores linear-attention cache states as dicts keyed
+# by state_idx, which neither the reference cache code nor swap/cache.py handle.
+# 5.13.1 is the newest release with qwen3_5 AND tensor-valued conv/recurrent states.
+# tokenizers 0.22.2 is the version transformers 5.13.1 requires (lock: 0.23.1).
+torch==2.13.0
+transformers==5.13.1
+accelerate==1.14.0
+tokenizers==0.22.2
+huggingface_hub==1.29.0
+safetensors==0.8.0
+numpy==2.2.6
+pandas==2.3.3
+pyyaml==6.0.3
+lingua-language-detector==2.1.1
+datasets==4.3.0
+langdetect==1.0.9
+sentencepiece==0.2.1
+protobuf==6.33.0
+pytest==8.4.2
+matplotlib==3.10.7
+scipy==1.18.1

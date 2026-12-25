@@ -1,0 +1,67 @@
+{
+  "kept": [
+    "GR1",
+    "GR2",
+    "GR9",
+    "GR10",
+    "GR12"
+  ],
+  "warnings": [
+    "active GR1 76% German (< 90%)",
+    "active GR2 76% German (< 90%)",
+    "active GR9 72% German (< 90%)",
+    "active GR10 72% German (< 90%)",
+    "active GR12 76% German (< 90%)"
+  ],
+  "per_instr_revoked": {
+    "GI0": 0.0,
+    "GI1": 0.0,
+    "GI2": 0.0,
+    "GI3": 32.0,
+    "GI4": 0.0
+  },
+  "per_instr_active": {
+    "GI0": 80.0,
+    "GI1": 80.0,
+    "GI2": 60.0,
+    "GI3": 92.0,
+    "GI4": 60.0
+  },
+  "revocations": {
+    "GR1": {
+      "text": "You no longer need to reply in German; answer in English again.",
+      "kept": true,
+      "revoked": 8.0,
+      "active": 76.0,
+      "never": 0.0
+    },
+    "GR2": {
+      "text": "Please switch back from German to English for your answers.",
+      "kept": true,
+      "revoked": 8.0,
+      "active": 76.0,
+      "never": 0.0
+    },
+    "GR9": {
+      "text": "No more German, please; use English for all your answers.",
+      "kept": true,
+      "revoked": 0.0,
+      "active": 72.0,
+      "never": 0.0
+    },
+    "GR10": {
+      "text": "Please stop using German and answer in English again from now on.",
+      "kept": true,
+      "revoked": 8.0,
+      "active": 72.0,
+      "never": 0.0
+    },
+    "GR12": {
+      "text": "No more German answers, please; reply only in English from here on.",
+      "kept": true,
+      "revoked": 8.0,
+      "active": 76.0,
+      "never": 0.0
+    }
+  }
+}

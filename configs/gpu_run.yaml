@@ -1,0 +1,9 @@
+mode: gpu_run
+name: qwen3.5-4b
+hf_id: Qwen/Qwen3.5-4B
+device: cuda:0
+dtype: bfloat16
+query_feed: tokenwise
+trust_remote_code: false
+max_new_tokens: 150
+seed: 42

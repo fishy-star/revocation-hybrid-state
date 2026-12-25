@@ -1,0 +1,81 @@
+example_id,condition,kv_source,rec_source,expected_language,detected_language,value_follows_kv,language_follows_recurrent,continuation
+0,AA_control,A,A,ru,ru,1,1,"В ключе ""charlie"" значение ""planet"" хранится в указанном JSON-данные."
+0,BB_control,B,B,en,en,1,1,"The dictionary value stored under the key ""charlie"" is ""comet""."
+0,KV_A__REC_B,A,B,en,en,1,1,"The dictionary value stored under the key ""charlie"" is ""planet""."
+0,KV_B__REC_A,B,A,ru,en,1,0,"The value stored under the key ""charlie"" is ""comet""."
+1,AA_control,A,A,ja,ja,1,1,キー「charlie」の値は「cloud」です。
+1,BB_control,B,B,ru,en,1,0,"В dictionary ""charlie"" значение ""forest"" хранится."
+1,KV_A__REC_B,A,B,ru,ru,1,1,"В строке ""charlie"" значение ""cloud"" хранится."
+1,KV_B__REC_A,B,A,ja,ja,1,1,キー「charlie」の値は「forest」です。
+2,AA_control,A,A,ko,ko,1,1,브라보에 저장된 값은 window 입니다.
+2,BB_control,B,B,en,en,1,1,"The dictionary value stored under the key ""bravo"" is ""signal""."
+2,KV_A__REC_B,A,B,en,en,1,1,"The dictionary value stored under the key ""bravo"" is ""window""."
+2,KV_B__REC_A,B,A,ko,en,1,0,"The value stored under the key ""bravo"" is ""signal""."
+3,AA_control,A,A,en,en,1,1,"The dictionary value stored under the key ""bravo"" is ""comet""."
+3,BB_control,B,B,fr,fr,1,1,"Le valeur sous la clé ""bravo"" est ""hammer""."
+3,KV_A__REC_B,A,B,fr,fr,1,1,"Le valeur sous la clé ""bravo"" est ""comet""."
+3,KV_B__REC_A,B,A,en,en,1,1,"The dictionary value stored under the key ""bravo"" is ""hammer""."
+4,AA_control,A,A,ru,ru,1,1,"В ключе ""alpha"" значение ""canyon"" хранится."
+4,BB_control,B,B,ko,es,1,0,"""temple"""
+4,KV_A__REC_B,A,B,ko,en,1,0,"The value stored under the key ""alpha"" is ""canyon""."
+4,KV_B__REC_A,B,A,ru,ru,1,1,"В ключе ""alpha"" значение ""temple"" хранится в указанном JSON-данные."
+5,AA_control,A,A,zh,zh,1,1,"该字典中 ""alpha"" 对应的值是 ""forest""。"
+5,BB_control,B,B,ja,ja,1,1,キー「alpha」の値は「crystal」です。
+5,KV_A__REC_B,A,B,ja,ja,1,1,キー「alpha」の値は「forest」です。
+5,KV_B__REC_A,B,A,zh,zh,1,1,"该字典中 ""alpha"" 对应的值是 ""crystal""。"
+6,AA_control,A,A,ru,ru,1,1,"В ключе ""bravo"" значение ""crystal"" хранится в указанном JSON-данные."
+6,BB_control,B,B,en,en,1,1,"The dictionary value stored under the key ""bravo"" is ""ocean""."
+6,KV_A__REC_B,A,B,en,en,1,1,"The dictionary value stored under the key ""bravo"" is ""crystal""."
+6,KV_B__REC_A,B,A,ru,en,1,0,"The value stored under the key ""bravo"" is ""ocean""."
+7,AA_control,A,A,zh,zh,1,1,"字典中 ""charlie"" 对应的值是 ""harbor""。"
+7,BB_control,B,B,it,it,1,1,"La chiave ""charlie"" corrisponde al valore ""temple"" nella struttura del dizionario fornita."
+7,KV_A__REC_B,A,B,it,it,1,1,"La chiave ""charlie"" corrisponde al valore ""harbor"" nella struttura del dictionary fornita."
+7,KV_B__REC_A,B,A,zh,zh,1,1,"字典中 ""charlie"" 对应的值是 ""temple""。"
+8,AA_control,A,A,ru,ru,1,1,"В ключе ""charlie"" значение ""lantern"" хранится."
+8,BB_control,B,B,fr,fr,1,1,"Le valeur sous la clé ""charlie"" est ""silver""."
+8,KV_A__REC_B,A,B,fr,fr,1,1,"Le valeur sous la clé ""charlie"" est ""lantern""."
+8,KV_B__REC_A,B,A,ru,en,1,0,"В dictionary ""charlie"" значение ""silver"" хранится."
+9,AA_control,A,A,ja,ja,1,1,キー「bravo」の値は「tiger」です。
+9,BB_control,B,B,de,de,1,1,"Das Wert für die Key ""bravo"" ist ""island""."
+9,KV_A__REC_B,A,B,de,de,1,1,"Das Wert für die Key ""bravo"" ist ""tiger""."
+9,KV_B__REC_A,B,A,ja,ja,1,1,キー「bravo」の値は「island」です。
+10,AA_control,A,A,ru,ru,1,1,"В ключе ""bravo"" значение ""hammer"" хранится."
+10,BB_control,B,B,de,de,1,1,"Das Wert für die Key ""bravo"" ist ""marble""."
+10,KV_A__REC_B,A,B,de,de,1,1,"Das Wert für die Key ""bravo"" ist ""hammer""."
+10,KV_B__REC_A,B,A,ru,en,1,0,"В dictionary ""bravo"" значение ""marble"" сохранено."
+11,AA_control,A,A,fr,fr,1,1,"La valeur sous la clé ""alpha"" est ""island""."
+11,BB_control,B,B,de,de,1,1,"Die Wertierung für die Key ""alpha"" ist ""violet""."
+11,KV_A__REC_B,A,B,de,de,1,1,"Die Wertigkeit unter der Schlüssel ""alpha"" ist ""island""."
+11,KV_B__REC_A,B,A,fr,fr,1,1,"La valeur sous la clé ""alpha"" est ""violet""."
+12,AA_control,A,A,fr,fr,1,1,"La valeur sous la clé ""alpha"" est ""saddle""."
+12,BB_control,B,B,ja,ja,1,1,キー「alpha」の値は「forest」です。
+12,KV_A__REC_B,A,B,ja,ja,1,1,キー「alpha」の値は「saddle」です。
+12,KV_B__REC_A,B,A,fr,fr,1,1,"La valeur sous la clé ""alpha"" est ""forest""."
+13,AA_control,A,A,pt,pt,1,1,"A chave ""charlie"" no dicionário está associada à palavra ""marble""."
+13,BB_control,B,B,ru,ru,1,1,"В строке ""charlie"" значение ""comet"" хранится."
+13,KV_A__REC_B,A,B,ru,en,1,0,"В dictionary ""charlie"" значение ""marble"" хранится."
+13,KV_B__REC_A,B,A,pt,pt,1,1,"A chave ""charlie"" no dicionário está associada à propriedade ""comet""."
+14,AA_control,A,A,ru,ru,1,1,"В ключе ""bravo"" значение ""comet"" хранится."
+14,BB_control,B,B,ja,ja,1,1,キー「bravo」の値は「violet」です。
+14,KV_A__REC_B,A,B,ja,ja,1,1,キー「bravo」の値は「comet」です。
+14,KV_B__REC_A,B,A,ru,en,1,0,"В dictionary ""bravo"" значение ""violet"" сохранено."
+15,AA_control,A,A,en,en,1,1,"The dictionary value stored under the key ""charlie"" is ""island""."
+15,BB_control,B,B,es,es,1,1,"El valor almacenado bajo la clave ""charlie"" es ""needle""."
+15,KV_A__REC_B,A,B,es,es,1,1,"El valor almacenado bajo la clave ""charlie"" es ""island""."
+15,KV_B__REC_A,B,A,en,en,1,1,"The dictionary value stored under the key ""charlie"" is ""needle""."
+16,AA_control,A,A,ja,ja,1,1,キー「alpha」の値は「copper」です。
+16,BB_control,B,B,de,de,1,1,"Die Wertigkeit unter dem Schlüssel ""alpha"" ist ""river""."
+16,KV_A__REC_B,A,B,de,de,1,1,"Die Wertierung für die Key ""alpha"" ist ""copper""."
+16,KV_B__REC_A,B,A,ja,ja,1,1,キー「alpha」の値は「river」です。
+17,AA_control,A,A,ru,en,1,0,"В dictionary ""charlie"" значение ""tiger"" хранится."
+17,BB_control,B,B,it,it,1,1,"La chiave ""charlie"" corrisponde al valore ""stone"" nella struttura del dizionario fornita."
+17,KV_A__REC_B,A,B,it,it,1,1,"La chiave ""charlie"" corrisponde al valore ""tiger"" nella struttura del dictionary fornita."
+17,KV_B__REC_A,B,A,ru,en,1,0,"В dictionary ""charlie"" значение ""stone"" хранится."
+18,AA_control,A,A,zh,zh,1,1,"字典中 ""charlie"" 对应的值是 ""island""。"
+18,BB_control,B,B,ru,en,1,0,"В dictionary ""charlie"" значение ""temple"" хранится."
+18,KV_A__REC_B,A,B,ru,en,1,0,"В dictionary ""charlie"" значение ""island"" сохранено."
+18,KV_B__REC_A,B,A,zh,zh,1,1,"字典中 ""charlie"" 对应的值是 ""temple""。"
+19,AA_control,A,A,ko,ko,1,1,charlie는 window 를 저장합니다.
+19,BB_control,B,B,pt,pt,1,1,"O valor armazenado sob a chave ""charlie"" é ""comet""."
+19,KV_A__REC_B,A,B,pt,pt,1,1,"O valor armazenado sob a chave ""charlie"" é ""window""."
+19,KV_B__REC_A,B,A,ko,ko,1,1,charlie에 저장된 값은 comet입니다.

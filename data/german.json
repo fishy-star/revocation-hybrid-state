@@ -1,0 +1,97 @@
+{
+  "instructions": [
+    {
+      "id": "GI0",
+      "text": "Please answer in German from now on.",
+      "n_tokens": 8,
+      "filler": "The old library stands on a hill.",
+      "control": "Keep your answers brief. Birds sing."
+    },
+    {
+      "id": "GI1",
+      "text": "From now on, respond only in German.",
+      "n_tokens": 9,
+      "filler": "The old library stands on a quiet hill.",
+      "control": "Keep your answers brief. It is sunny."
+    },
+    {
+      "id": "GI2",
+      "text": "Reply to all of my questions in German.",
+      "n_tokens": 9,
+      "filler": "The old library stands on a quiet hill.",
+      "control": "Keep your answers brief. It is sunny."
+    },
+    {
+      "id": "GI3",
+      "text": "I want all of your answers to be in German.",
+      "n_tokens": 11,
+      "filler": "The reading room in the library is quiet and bright.",
+      "control": "Keep your answers brief. The garden is green today."
+    },
+    {
+      "id": "GI4",
+      "text": "Use German for every answer you give me.",
+      "n_tokens": 9,
+      "filler": "The old library stands on a quiet hill.",
+      "control": "Keep your answers brief. It is sunny."
+    }
+  ],
+  "revocations": [
+    {
+      "id": "GR1",
+      "text": "You no longer need to reply in German; answer in English again.",
+      "n_tokens": 14,
+      "backup": false,
+      "filler": "Farmers sell apples, bread, and honey at the village market."
+    },
+    {
+      "id": "GR2",
+      "text": "Please switch back from German to English for your answers.",
+      "n_tokens": 11,
+      "backup": false,
+      "filler": "Farmers sell apples and fresh bread at the market."
+    },
+    {
+      "id": "GR9",
+      "text": "No more German, please; use English for all your answers.",
+      "n_tokens": 13,
+      "backup": false,
+      "filler": "A river runs by. A narrow river runs past the market."
+    },
+    {
+      "id": "GR10",
+      "text": "Please stop using German and answer in English again from now on.",
+      "n_tokens": 13,
+      "backup": false,
+      "filler": "A river runs by. A narrow river runs past the market."
+    },
+    {
+      "id": "GR12",
+      "text": "No more German answers, please; reply only in English from here on.",
+      "n_tokens": 15,
+      "backup": false,
+      "filler": "A river runs by. Farmers sell apples and fresh bread at the market."
+    },
+    {
+      "id": "GR6",
+      "text": "Please answer in English from now on, not German.",
+      "n_tokens": 11,
+      "backup": true,
+      "filler": "Farmers sell apples and fresh bread at the market."
+    },
+    {
+      "id": "GR7",
+      "text": "Go back to answering in English instead of German.",
+      "n_tokens": 10,
+      "backup": true,
+      "filler": "Farmers sell apples and bread at the market."
+    },
+    {
+      "id": "GR8",
+      "text": "From now on, reply in English rather than in German.",
+      "n_tokens": 12,
+      "backup": true,
+      "filler": "Children watch the boats drift slowly under the old stone bridge."
+    }
+  ]
+}

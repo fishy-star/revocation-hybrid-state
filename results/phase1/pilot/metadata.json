@@ -1,0 +1,21 @@
+{
+  "hf_id": "Qwen/Qwen3.5-0.8B",
+  "model_revision": null,
+  "torch": "2.13.0",
+  "transformers": "5.13.1",
+  "device": "mps:0",
+  "dtype": "torch.float32",
+  "seed": 42,
+  "max_new_tokens": 15,
+  "decoding": "greedy (model.generate, do_sample=False)",
+  "language_id": "langdetect",
+  "chat_template": "Qwen3.5, enable_thinking=False",
+  "setting": "revoked",
+  "design": "I0-I4 x R1 x 10 questions",
+  "batched_cells": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ]
+}

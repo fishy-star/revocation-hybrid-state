@@ -1,0 +1,5 @@
+condition,value_follows_kv,language_follows_recurrent
+AA_control,1.0,0.95
+BB_control,1.0,0.85
+KV_A__REC_B,1.0,0.85
+KV_B__REC_A,1.0,0.65

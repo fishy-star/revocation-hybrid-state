@@ -1,0 +1,24 @@
+AGREEMENT ref-MPS vs ours-MPS n=20 (per cell)
+  condition  n identical_first_100_chars same_scored_language same_value_source_score  ref_continuations_over_100_chars
+ AA_control 20                     20/20                20/20                   20/20                                 0
+ BB_control 20                     20/20                20/20                   20/20                                 0
+KV_A__REC_B 20                     20/20                20/20                   20/20                                 0
+KV_B__REC_A 20                     20/20                20/20                   20/20                                 0
+
+AGREEMENT ours-MPS n=20 vs ours-MPS n=50 run, first 20 examples
+  condition  n identical_first_100_chars same_scored_language
+ AA_control 20                     20/20                20/20
+ BB_control 20                     20/20                20/20
+KV_A__REC_B 20                     20/20                20/20
+KV_B__REC_A 20                     20/20                20/20
+
+SUMMARY SCORES
+condition                             AA_control  BB_control  KV_A__REC_B  KV_B__REC_A
+value_follows_kv|refMPS_n20                 1.00        1.00         1.00         1.00
+lang_follows_rec|refMPS_n20                 0.95        0.85         0.85         0.65
+value_follows_kv|oursMPS_n20                1.00        1.00         1.00         1.00
+lang_follows_rec|oursMPS_n20                0.95        0.85         0.85         0.65
+value_follows_kv|oursMPS_n50                1.00        1.00         1.00         1.00
+lang_follows_rec|oursMPS_n50                0.96        0.94         0.84         0.78
+value_follows_kv|oursMPS_n50_first20        1.00        1.00         1.00         1.00
+lang_follows_rec|oursMPS_n50_first20        0.95        0.85         0.85         0.65

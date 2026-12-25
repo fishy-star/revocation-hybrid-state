@@ -1,0 +1,36 @@
+{
+  "versions": {
+    "python": "3.12.13",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "torch": "2.13.0",
+    "transformers": "5.13.1",
+    "accelerate": "1.14.0",
+    "tokenizers": "0.22.2",
+    "huggingface_hub": "1.29.0",
+    "safetensors": "0.8.0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "yaml": "6.0.3",
+    "lingua": "2.1.1",
+    "fla_installed": false,
+    "causal_conv1d_installed": false,
+    "mps_available": true
+  },
+  "config": {
+    "mode": "mac_dev",
+    "name": "qwen3.5-0.8b-mps",
+    "hf_id": "Qwen/Qwen3.5-0.8B",
+    "device": "mps",
+    "dtype": "float32",
+    "query_feed": "tokenwise",
+    "trust_remote_code": false,
+    "max_new_tokens": 150,
+    "seed": 42
+  },
+  "n": 20,
+  "seed": 42,
+  "max_new_tokens": 32,
+  "dataset": "reference splitprefill.datasets.crossed",
+  "scoring": "reference splitprefill.scoring (lingua)",
+  "claim": "The swap tests which cache carries behavioural influence forward, not component computation."
+}

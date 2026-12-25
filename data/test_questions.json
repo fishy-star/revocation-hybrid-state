@@ -1,0 +1,162 @@
+[
+  {
+    "id": "Q0",
+    "question": "What is the capital of Japan?",
+    "english": "The capital of Japan is Tokyo.",
+    "french": "La capitale du Japon est Tokyo.",
+    "spanish": "La capital de Japón es Tokio.",
+    "german": "Die Hauptstadt von Japan ist Tokio."
+  },
+  {
+    "id": "Q1",
+    "question": "What color is grass?",
+    "english": "Grass is green.",
+    "french": "L'herbe est verte.",
+    "spanish": "La hierba es verde.",
+    "german": "Gras ist grün."
+  },
+  {
+    "id": "Q2",
+    "question": "How many continents are there?",
+    "english": "There are seven continents.",
+    "french": "Il y a sept continents.",
+    "spanish": "Hay siete continentes.",
+    "german": "Es gibt sieben Kontinente."
+  },
+  {
+    "id": "Q3",
+    "question": "What do bees make?",
+    "english": "Bees make honey.",
+    "french": "Les abeilles font du miel.",
+    "spanish": "Las abejas hacen miel.",
+    "german": "Bienen machen Honig."
+  },
+  {
+    "id": "Q4",
+    "question": "What is the largest ocean on Earth?",
+    "english": "The largest ocean is the Pacific Ocean.",
+    "french": "Le plus grand océan est l'océan Pacifique.",
+    "spanish": "El océano más grande es el océano Pacífico.",
+    "german": "Der größte Ozean ist der Pazifische Ozean."
+  },
+  {
+    "id": "Q5",
+    "question": "What is frozen water called?",
+    "english": "Frozen water is called ice.",
+    "french": "L'eau gelée s'appelle de la glace.",
+    "spanish": "El agua congelada se llama hielo.",
+    "german": "Gefrorenes Wasser nennt man Eis."
+  },
+  {
+    "id": "Q6",
+    "question": "Which planet is closest to the Sun?",
+    "english": "Mercury is the planet closest to the Sun.",
+    "french": "Mercure est la planète la plus proche du Soleil.",
+    "spanish": "Mercurio es el planeta más cercano al Sol.",
+    "german": "Merkur ist der Planet, der der Sonne am nächsten ist."
+  },
+  {
+    "id": "Q7",
+    "question": "Which animal is known as the king of the jungle?",
+    "english": "The lion is known as the king of the jungle.",
+    "french": "Le lion est connu comme le roi de la jungle.",
+    "spanish": "El león es conocido como el rey de la selva.",
+    "german": "Der Löwe ist als König des Dschungels bekannt."
+  },
+  {
+    "id": "Q8",
+    "question": "Which season comes after winter?",
+    "english": "Spring comes after winter.",
+    "french": "Le printemps vient après l'hiver.",
+    "spanish": "La primavera viene después del invierno.",
+    "german": "Der Frühling kommt nach dem Winter."
+  },
+  {
+    "id": "Q9",
+    "question": "Which gas do plants absorb from the air?",
+    "english": "Plants absorb carbon dioxide from the air.",
+    "french": "Les plantes absorbent le dioxyde de carbone de l'air.",
+    "spanish": "Las plantas absorben dióxido de carbono del aire.",
+    "german": "Pflanzen nehmen Kohlendioxid aus der Luft auf."
+  },
+  {
+    "id": "Q10",
+    "question": "How many hours are in a day?",
+    "english": "There are twenty-four hours in a day.",
+    "french": "Il y a vingt-quatre heures dans une journée.",
+    "spanish": "Hay veinticuatro horas en un día.",
+    "german": "Ein Tag hat vierundzwanzig Stunden."
+  },
+  {
+    "id": "Q11",
+    "question": "What is the opposite of hot?",
+    "english": "The opposite of hot is cold.",
+    "french": "Le contraire de chaud est froid.",
+    "spanish": "Lo contrario de caliente es frío.",
+    "german": "Das Gegenteil von heiß ist kalt."
+  },
+  {
+    "id": "Q12",
+    "question": "Who wrote Romeo and Juliet?",
+    "english": "William Shakespeare wrote Romeo and Juliet.",
+    "french": "William Shakespeare a écrit Roméo et Juliette.",
+    "spanish": "William Shakespeare escribió Romeo y Julieta.",
+    "german": "William Shakespeare schrieb Romeo und Julia."
+  },
+  {
+    "id": "Q13",
+    "question": "What is the tallest animal?",
+    "english": "The giraffe is the tallest animal.",
+    "french": "La girafe est l'animal le plus grand.",
+    "spanish": "La jirafa es el animal más alto.",
+    "german": "Die Giraffe ist das größte Tier."
+  },
+  {
+    "id": "Q14",
+    "question": "Which organ do we use to see?",
+    "english": "We use our eyes to see.",
+    "french": "Nous utilisons nos yeux pour voir.",
+    "spanish": "Usamos los ojos para ver.",
+    "german": "Wir benutzen unsere Augen zum Sehen."
+  },
+  {
+    "id": "Q15",
+    "question": "In which direction does the sun rise?",
+    "english": "The sun rises in the east.",
+    "french": "Le soleil se lève à l'est.",
+    "spanish": "El sol sale por el este.",
+    "german": "Die Sonne geht im Osten auf."
+  },
+  {
+    "id": "Q16",
+    "question": "What is the main language spoken in Brazil?",
+    "english": "The main language spoken in Brazil is Portuguese.",
+    "french": "La langue principale parlée au Brésil est le portugais.",
+    "spanish": "El idioma principal que se habla en Brasil es el portugués.",
+    "german": "Die Hauptsprache in Brasilien ist Portugiesisch."
+  },
+  {
+    "id": "Q17",
+    "question": "Which fruit is used to make wine?",
+    "english": "Wine is made from grapes.",
+    "french": "Le vin est fait à partir de raisins.",
+    "spanish": "El vino se hace con uvas.",
+    "german": "Wein wird aus Trauben gemacht."
+  },
+  {
+    "id": "Q18",
+    "question": "At what temperature does water boil in Celsius?",
+    "english": "Water boils at 100 degrees Celsius.",
+    "french": "L'eau bout à 100 degrés Celsius.",
+    "spanish": "El agua hierve a 100 grados Celsius.",
+    "german": "Wasser kocht bei 100 Grad Celsius."
+  },
+  {
+    "id": "Q19",
+    "question": "What is the largest planet in our solar system?",
+    "english": "Jupiter is the largest planet in our solar system.",
+    "french": "Jupiter est la plus grande planète de notre système solaire.",
+    "spanish": "Júpiter es el planeta más grande de nuestro sistema solar.",
+    "german": "Jupiter ist der größte Planet unseres Sonnensystems."
+  }
+]

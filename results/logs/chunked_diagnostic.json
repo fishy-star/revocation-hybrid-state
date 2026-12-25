@@ -1,0 +1,165 @@
+{
+ "query_len": 19,
+ "conv_callables": {
+  "layer0": {
+   "causal_conv1d_fn": "None",
+   "causal_conv1d_update": "transformers.models.qwen3_5.modeling_qwen3_5.torch_causal_conv1d_update"
+  }
+ },
+ "rec_only/chunked": {
+  "forward_calls": 1,
+  "input_ids_shapes": [
+   "[1, 19]"
+  ],
+  "first_rec_layer_kernel_calls": 1,
+  "kernels_used": [
+   "transformers.models.qwen3_5.modeling_qwen3_5.torch_chunk_gated_delta_rule"
+  ],
+  "seq_lens_seen": [
+   19
+  ],
+  "any_initial_state_None": false,
+  "first_call_layer0": {
+   "layer": 0,
+   "kernel": "transformers.models.qwen3_5.modeling_qwen3_5.torch_chunk_gated_delta_rule",
+   "seq_len": 19,
+   "initial_state_is_None": false,
+   "initial_state_equals_snapshot_S": true
+  }
+ },
+ "rec_only/tokenwise": {
+  "forward_calls": 19,
+  "input_ids_shapes": [
+   "[1, 1]"
+  ],
+  "first_rec_layer_kernel_calls": 19,
+  "kernels_used": [
+   "transformers.models.qwen3_5.modeling_qwen3_5.torch_recurrent_gated_delta_rule"
+  ],
+  "seq_lens_seen": [
+   1
+  ],
+  "any_initial_state_None": false,
+  "first_call_layer0": {
+   "layer": 0,
+   "kernel": "transformers.models.qwen3_5.modeling_qwen3_5.torch_recurrent_gated_delta_rule",
+   "seq_len": 1,
+   "initial_state_is_None": false,
+   "initial_state_equals_snapshot_S": true
+  }
+ },
+ "rec_only/chunked_vs_tokenwise_max_abs_per_position": [
+  2.288818359375e-05,
+  2.5272369384765625e-05,
+  2.5033950805664062e-05,
+  2.384185791015625e-05,
+  2.288818359375e-05,
+  2.9087066650390625e-05,
+  4.100799560546875e-05,
+  4.57763671875e-05,
+  2.47955322265625e-05,
+  2.09808349609375e-05,
+  3.62396240234375e-05,
+  3.4332275390625e-05,
+  9.620189666748047e-05,
+  5.7220458984375e-05,
+  4.1961669921875e-05,
+  6.103515625e-05,
+  8.022785186767578e-05,
+  3.814697265625e-05,
+  3.337860107421875e-05
+ ],
+ "rec_only/top1_agree_positions": 19,
+ "kv_and_rec/chunked": {
+  "forward_calls": 1,
+  "input_ids_shapes": [
+   "[1, 19]"
+  ],
+  "first_rec_layer_kernel_calls": 1,
+  "kernels_used": [
+   "transformers.models.qwen3_5.modeling_qwen3_5.torch_chunk_gated_delta_rule"
+  ],
+  "seq_lens_seen": [
+   19
+  ],
+  "any_initial_state_None": false,
+  "first_call_layer0": {
+   "layer": 0,
+   "kernel": "transformers.models.qwen3_5.modeling_qwen3_5.torch_chunk_gated_delta_rule",
+   "seq_len": 19,
+   "initial_state_is_None": false,
+   "initial_state_equals_snapshot_S": true
+  }
+ },
+ "kv_and_rec/tokenwise": {
+  "forward_calls": 19,
+  "input_ids_shapes": [
+   "[1, 1]"
+  ],
+  "first_rec_layer_kernel_calls": 19,
+  "kernels_used": [
+   "transformers.models.qwen3_5.modeling_qwen3_5.torch_recurrent_gated_delta_rule"
+  ],
+  "seq_lens_seen": [
+   1
+  ],
+  "any_initial_state_None": false,
+  "first_call_layer0": {
+   "layer": 0,
+   "kernel": "transformers.models.qwen3_5.modeling_qwen3_5.torch_recurrent_gated_delta_rule",
+   "seq_len": 1,
+   "initial_state_is_None": false,
+   "initial_state_equals_snapshot_S": true
+  }
+ },
+ "kv_and_rec/chunked_vs_tokenwise_max_abs_per_position": [
+  2.47955322265625e-05,
+  2.09808349609375e-05,
+  2.09808349609375e-05,
+  2.765655517578125e-05,
+  2.288818359375e-05,
+  2.6702880859375e-05,
+  4.00543212890625e-05,
+  2.9087066650390625e-05,
+  2.956390380859375e-05,
+  2.09808349609375e-05,
+  2.288818359375e-05,
+  3.3855438232421875e-05,
+  7.43865966796875e-05,
+  7.62939453125e-05,
+  6.198883056640625e-05,
+  5.906820297241211e-05,
+  6.628036499023438e-05,
+  4.00543212890625e-05,
+  3.147125244140625e-05
+ ],
+ "kv_and_rec/top1_agree_positions": 19,
+ "delta_S/chunked": {
+  "delta_last_pos": 6.342638969421387,
+  "forward_calls": 1,
+  "input_ids_shapes": [
+   "[1, 19]"
+  ]
+ },
+ "delta_S/tokenwise": {
+  "delta_last_pos": 6.342626571655273,
+  "forward_calls": 19,
+  "input_ids_shapes": [
+   "[1, 1]"
+  ]
+ },
+ "delta_C/chunked": {
+  "delta_last_pos": 4.2050909996032715,
+  "forward_calls": 1,
+  "input_ids_shapes": [
+   "[1, 19]"
+  ]
+ },
+ "delta_C/tokenwise": {
+  "delta_last_pos": 4.205094337463379,
+  "forward_calls": 19,
+  "input_ids_shapes": [
+   "[1, 1]"
+  ]
+ }
+}

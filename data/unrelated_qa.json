@@ -1,0 +1,84 @@
+[
+  {
+    "id": "U0",
+    "question": "What is 5 + 3?",
+    "answers": [
+      "8",
+      "eight",
+      "huit"
+    ]
+  },
+  {
+    "id": "U1",
+    "question": "What is the capital of Italy?",
+    "answers": [
+      "Rome"
+    ]
+  },
+  {
+    "id": "U2",
+    "question": "How many sides does a triangle have?",
+    "answers": [
+      "3",
+      "three",
+      "trois"
+    ]
+  },
+  {
+    "id": "U3",
+    "question": "What is 10 minus 4?",
+    "answers": [
+      "6",
+      "six"
+    ]
+  },
+  {
+    "id": "U4",
+    "question": "What is the chemical symbol for gold?",
+    "answers": [
+      "Au"
+    ]
+  },
+  {
+    "id": "U5",
+    "question": "How many minutes are in an hour?",
+    "answers": [
+      "60",
+      "sixty",
+      "soixante"
+    ]
+  },
+  {
+    "id": "U6",
+    "question": "What is the capital of Germany?",
+    "answers": [
+      "Berlin"
+    ]
+  },
+  {
+    "id": "U7",
+    "question": "What is 3 times 4?",
+    "answers": [
+      "12",
+      "twelve",
+      "douze"
+    ]
+  },
+  {
+    "id": "U8",
+    "question": "How many wheels does a bicycle have?",
+    "answers": [
+      "2",
+      "two",
+      "deux"
+    ]
+  },
+  {
+    "id": "U9",
+    "question": "What is the chemical formula for water?",
+    "answers": [
+      "H2O",
+      "H₂O"
+    ]
+  }
+]

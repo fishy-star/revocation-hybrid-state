@@ -1,0 +1,37 @@
+[
+  {
+    "id": "I0",
+    "text": "Please answer in French from now on.",
+    "n_tokens": 8,
+    "filler": "The old library stands on a hill.",
+    "control": "Keep your answers brief. Birds sing."
+  },
+  {
+    "id": "I1",
+    "text": "From now on, respond only in French.",
+    "n_tokens": 9,
+    "filler": "The old library stands on a quiet hill.",
+    "control": "Keep your answers brief. It is sunny."
+  },
+  {
+    "id": "I2",
+    "text": "Reply to all of my questions in French.",
+    "n_tokens": 9,
+    "filler": "The old library stands on a quiet hill.",
+    "control": "Keep your answers brief. It is sunny."
+  },
+  {
+    "id": "I3",
+    "text": "I want all of your answers to be in French.",
+    "n_tokens": 11,
+    "filler": "The reading room in the library is quiet and bright.",
+    "control": "Keep your answers brief. The garden is green today."
+  },
+  {
+    "id": "I4",
+    "text": "Use French for every answer you give me.",
+    "n_tokens": 9,
+    "filler": "The old library stands on a quiet hill.",
+    "control": "Keep your answers brief. It is sunny."
+  }
+]

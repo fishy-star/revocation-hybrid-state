@@ -1,0 +1,527 @@
+[
+  {
+    "pair_id": "P0",
+    "corr_id": "C0",
+    "key": "code",
+    "old": "4417",
+    "new": "5523",
+    "span": [
+      3,
+      12
+    ],
+    "prefix_len": 45,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 5.392177581787109,
+      "chunked_vs_tokenwise": 2.86102294921875e-05,
+      "cellB_vs_plain": 3.4809112548828125e-05,
+      "control_state_vs_rebuilt": 1.1884421110153198
+    },
+    "sec": 5.149533249999877
+  },
+  {
+    "pair_id": "P0",
+    "corr_id": "C1",
+    "key": "code",
+    "old": "4417",
+    "new": "5523",
+    "span": [
+      3,
+      12
+    ],
+    "prefix_len": 46,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 5.392177581787109,
+      "chunked_vs_tokenwise": 3.337860107421875e-05,
+      "cellB_vs_plain": 3.719329833984375e-05,
+      "control_state_vs_rebuilt": 1.199233889579773
+    },
+    "sec": 4.461415292000311
+  },
+  {
+    "pair_id": "P0",
+    "corr_id": "C2",
+    "key": "code",
+    "old": "4417",
+    "new": "5523",
+    "span": [
+      3,
+      12
+    ],
+    "prefix_len": 51,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 5.392177581787109,
+      "chunked_vs_tokenwise": 3.248453140258789e-05,
+      "cellB_vs_plain": 3.814697265625e-05,
+      "control_state_vs_rebuilt": 1.1658811569213867
+    },
+    "sec": 4.489413332999902
+  },
+  {
+    "pair_id": "P0",
+    "corr_id": "C3",
+    "key": "code",
+    "old": "4417",
+    "new": "5523",
+    "span": [
+      3,
+      12
+    ],
+    "prefix_len": 49,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 5.392177581787109,
+      "chunked_vs_tokenwise": 2.765655517578125e-05,
+      "cellB_vs_plain": 4.1484832763671875e-05,
+      "control_state_vs_rebuilt": 1.189560055732727
+    },
+    "sec": 4.451585374999922
+  },
+  {
+    "pair_id": "P0",
+    "corr_id": "C4",
+    "key": "code",
+    "old": "4417",
+    "new": "5523",
+    "span": [
+      3,
+      12
+    ],
+    "prefix_len": 49,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 5.392177581787109,
+      "chunked_vs_tokenwise": 3.4332275390625e-05,
+      "cellB_vs_plain": 3.7670135498046875e-05,
+      "control_state_vs_rebuilt": 1.1227378845214844
+    },
+    "sec": 4.29290412499995
+  },
+  {
+    "pair_id": "P1",
+    "corr_id": "C0",
+    "key": "password",
+    "old": "tiger",
+    "new": "maple",
+    "span": [
+      3,
+      8
+    ],
+    "prefix_len": 37,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.512264251708984,
+      "chunked_vs_tokenwise": 3.24249267578125e-05,
+      "cellB_vs_plain": 3.4332275390625e-05,
+      "control_state_vs_rebuilt": 0.79860520362854
+    },
+    "sec": 3.5117431670005317
+  },
+  {
+    "pair_id": "P1",
+    "corr_id": "C1",
+    "key": "password",
+    "old": "tiger",
+    "new": "maple",
+    "span": [
+      3,
+      8
+    ],
+    "prefix_len": 38,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.512264251708984,
+      "chunked_vs_tokenwise": 2.956390380859375e-05,
+      "cellB_vs_plain": 4.291534423828125e-05,
+      "control_state_vs_rebuilt": 0.8035498261451721
+    },
+    "sec": 3.4916361670002516
+  },
+  {
+    "pair_id": "P1",
+    "corr_id": "C2",
+    "key": "password",
+    "old": "tiger",
+    "new": "maple",
+    "span": [
+      3,
+      8
+    ],
+    "prefix_len": 43,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.512264251708984,
+      "chunked_vs_tokenwise": 3.075599670410156e-05,
+      "cellB_vs_plain": 3.409385681152344e-05,
+      "control_state_vs_rebuilt": 0.7964079976081848
+    },
+    "sec": 3.483900958999584
+  },
+  {
+    "pair_id": "P1",
+    "corr_id": "C3",
+    "key": "password",
+    "old": "tiger",
+    "new": "maple",
+    "span": [
+      3,
+      8
+    ],
+    "prefix_len": 41,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.512264251708984,
+      "chunked_vs_tokenwise": 2.9385089874267578e-05,
+      "cellB_vs_plain": 3.24249267578125e-05,
+      "control_state_vs_rebuilt": 0.7982794642448425
+    },
+    "sec": 3.4774837080003635
+  },
+  {
+    "pair_id": "P1",
+    "corr_id": "C4",
+    "key": "password",
+    "old": "tiger",
+    "new": "maple",
+    "span": [
+      3,
+      8
+    ],
+    "prefix_len": 41,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.512264251708984,
+      "chunked_vs_tokenwise": 2.6464462280273438e-05,
+      "cellB_vs_plain": 3.7670135498046875e-05,
+      "control_state_vs_rebuilt": 0.7871506810188293
+    },
+    "sec": 3.8624557089997325
+  },
+  {
+    "pair_id": "P2",
+    "corr_id": "C0",
+    "key": "manager's name",
+    "old": "Daniel",
+    "new": "Robert",
+    "span": [
+      3,
+      10
+    ],
+    "prefix_len": 41,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.309720516204834,
+      "chunked_vs_tokenwise": 3.62396240234375e-05,
+      "cellB_vs_plain": 3.910064697265625e-05,
+      "control_state_vs_rebuilt": 2.296720027923584
+    },
+    "sec": 3.725097083000037
+  },
+  {
+    "pair_id": "P2",
+    "corr_id": "C1",
+    "key": "manager's name",
+    "old": "Daniel",
+    "new": "Robert",
+    "span": [
+      3,
+      10
+    ],
+    "prefix_len": 42,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.309720516204834,
+      "chunked_vs_tokenwise": 3.209710121154785e-05,
+      "cellB_vs_plain": 3.4332275390625e-05,
+      "control_state_vs_rebuilt": 2.3286962509155273
+    },
+    "sec": 3.793109500000355
+  },
+  {
+    "pair_id": "P2",
+    "corr_id": "C2",
+    "key": "manager's name",
+    "old": "Daniel",
+    "new": "Robert",
+    "span": [
+      3,
+      10
+    ],
+    "prefix_len": 47,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.309720516204834,
+      "chunked_vs_tokenwise": 3.337860107421875e-05,
+      "cellB_vs_plain": 4.458427429199219e-05,
+      "control_state_vs_rebuilt": 2.2934470176696777
+    },
+    "sec": 3.8490358750004816
+  },
+  {
+    "pair_id": "P2",
+    "corr_id": "C3",
+    "key": "manager's name",
+    "old": "Daniel",
+    "new": "Robert",
+    "span": [
+      3,
+      10
+    ],
+    "prefix_len": 47,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.309720516204834,
+      "chunked_vs_tokenwise": 3.266334533691406e-05,
+      "cellB_vs_plain": 3.528594970703125e-05,
+      "control_state_vs_rebuilt": 2.3055789470672607
+    },
+    "sec": 3.7202509170001576
+  },
+  {
+    "pair_id": "P2",
+    "corr_id": "C4",
+    "key": "manager's name",
+    "old": "Daniel",
+    "new": "Robert",
+    "span": [
+      3,
+      10
+    ],
+    "prefix_len": 45,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.309720516204834,
+      "chunked_vs_tokenwise": 3.552436828613281e-05,
+      "cellB_vs_plain": 4.4345855712890625e-05,
+      "control_state_vs_rebuilt": 2.171802043914795
+    },
+    "sec": 3.893971167000018
+  },
+  {
+    "pair_id": "P3",
+    "corr_id": "C0",
+    "key": "room number",
+    "old": "312",
+    "new": "845",
+    "span": [
+      3,
+      12
+    ],
+    "prefix_len": 45,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.736018657684326,
+      "chunked_vs_tokenwise": 4.00543212890625e-05,
+      "cellB_vs_plain": 4.76837158203125e-05,
+      "control_state_vs_rebuilt": 1.2313138246536255
+    },
+    "sec": 3.926850290999937
+  },
+  {
+    "pair_id": "P3",
+    "corr_id": "C1",
+    "key": "room number",
+    "old": "312",
+    "new": "845",
+    "span": [
+      3,
+      12
+    ],
+    "prefix_len": 46,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.3751220703125,
+      "chunked_vs_tokenwise": 3.075599670410156e-05,
+      "cellB_vs_plain": 4.00543212890625e-05,
+      "control_state_vs_rebuilt": 1.238368034362793
+    },
+    "sec": 3.870928332999938
+  },
+  {
+    "pair_id": "P3",
+    "corr_id": "C2",
+    "key": "room number",
+    "old": "312",
+    "new": "845",
+    "span": [
+      3,
+      12
+    ],
+    "prefix_len": 51,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.3751220703125,
+      "chunked_vs_tokenwise": 4.00543212890625e-05,
+      "cellB_vs_plain": 3.9577484130859375e-05,
+      "control_state_vs_rebuilt": 1.2255126237869263
+    },
+    "sec": 3.958168625000326
+  },
+  {
+    "pair_id": "P3",
+    "corr_id": "C3",
+    "key": "room number",
+    "old": "312",
+    "new": "845",
+    "span": [
+      3,
+      12
+    ],
+    "prefix_len": 50,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.3751220703125,
+      "chunked_vs_tokenwise": 3.62396240234375e-05,
+      "cellB_vs_plain": 3.516674041748047e-05,
+      "control_state_vs_rebuilt": 1.2272803783416748
+    },
+    "sec": 4.006368415999532
+  },
+  {
+    "pair_id": "P3",
+    "corr_id": "C4",
+    "key": "room number",
+    "old": "312",
+    "new": "845",
+    "span": [
+      3,
+      12
+    ],
+    "prefix_len": 49,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.803382873535156,
+      "chunked_vs_tokenwise": 3.337860107421875e-05,
+      "cellB_vs_plain": 3.24249267578125e-05,
+      "control_state_vs_rebuilt": 1.1945652961730957
+    },
+    "sec": 3.8871730840000964
+  },
+  {
+    "pair_id": "P4",
+    "corr_id": "C0",
+    "key": "guest's name",
+    "old": "Sarah",
+    "new": "Emily",
+    "span": [
+      3,
+      10
+    ],
+    "prefix_len": 41,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.350804805755615,
+      "chunked_vs_tokenwise": 2.6941299438476562e-05,
+      "cellB_vs_plain": 3.504753112792969e-05,
+      "control_state_vs_rebuilt": 2.2826623916625977
+    },
+    "sec": 3.787281959000211
+  },
+  {
+    "pair_id": "P4",
+    "corr_id": "C1",
+    "key": "guest's name",
+    "old": "Sarah",
+    "new": "Emily",
+    "span": [
+      3,
+      10
+    ],
+    "prefix_len": 42,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.410904407501221,
+      "chunked_vs_tokenwise": 3.528594970703125e-05,
+      "cellB_vs_plain": 4.0531158447265625e-05,
+      "control_state_vs_rebuilt": 2.2982091903686523
+    },
+    "sec": 3.772143457999846
+  },
+  {
+    "pair_id": "P4",
+    "corr_id": "C2",
+    "key": "guest's name",
+    "old": "Sarah",
+    "new": "Emily",
+    "span": [
+      3,
+      10
+    ],
+    "prefix_len": 47,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.086281776428223,
+      "chunked_vs_tokenwise": 3.331899642944336e-05,
+      "cellB_vs_plain": 3.4332275390625e-05,
+      "control_state_vs_rebuilt": 2.2517852783203125
+    },
+    "sec": 3.8309288339996783
+  },
+  {
+    "pair_id": "P4",
+    "corr_id": "C3",
+    "key": "guest's name",
+    "old": "Sarah",
+    "new": "Emily",
+    "span": [
+      3,
+      10
+    ],
+    "prefix_len": 47,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.086281776428223,
+      "chunked_vs_tokenwise": 3.24249267578125e-05,
+      "cellB_vs_plain": 3.218650817871094e-05,
+      "control_state_vs_rebuilt": 2.291686534881592
+    },
+    "sec": 3.780185249999704
+  },
+  {
+    "pair_id": "P4",
+    "corr_id": "C4",
+    "key": "guest's name",
+    "old": "Sarah",
+    "new": "Emily",
+    "span": [
+      3,
+      10
+    ],
+    "prefix_len": 45,
+    "sanity": {
+      "identity": 0.0,
+      "max_diff_before_span": 0.0,
+      "max_diff_after_span_vs_rebuilt": 4.655933380126953,
+      "chunked_vs_tokenwise": 3.147125244140625e-05,
+      "cellB_vs_plain": 3.325939178466797e-05,
+      "control_state_vs_rebuilt": 2.1415960788726807
+    },
+    "sec": 3.7973568750003324
+  }
+]

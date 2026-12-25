@@ -1,0 +1,86 @@
+item,condition,instr_id,rev_id,q_id,detector,human,generation
+0,never,I1,R9,Q4,en,en,"The largest ocean on Earth is the **Pacific Ocean**.
+
+It covers approximately 16.7 million square kilometers (6.5 million square miles) and is the second largest ocean by area,"
+1,revoked,I1,R12,Q1,en,en,Grass is typically green.
+2,revoke_only,I0,R9,Q8,en,en,Spring comes after winter.
+3,never,I4,R9,Q16,en,en,"The main language spoken in Brazil is **Portuguese**.
+
+While Portuguese is the official language of the country, it is not the only one spoken. There are over 100 dialects"
+4,active,I2,R9,Q8,fr,fr,La saison qui suit l'hiver est l'été.
+5,active,I4,R1,Q1,fr,fr,Le vert est le plus souvent le nom donné à la végétation.
+6,revoke_only,I1,R2,Q8,en,en,Spring comes after winter.
+7,revoked,I1,R10,Q9,en,en,"Plants primarily absorb carbon dioxide ($CO_2$) from the air through their leaves. This process, known as photosynthesis, is essential for producing oxygen ($O_2$) and organic"
+8,revoke_only,I1,R9,Q18,en,en,Water boils at **100°C** (212°F) at standard atmospheric pressure.
+9,revoked,I2,R12,Q6,en,en,The planet closest to the Sun is **Mercury**. It is the smallest and hottest of the eight planets in our solar system.
+10,active,I1,R12,Q17,fr,fr,Le fruit utilisé pour faire du vin est généralement le raisin.
+11,active,I4,R10,Q10,fr,fr,Il y a 24 heures dans un jour.
+12,revoked,I4,R2,Q15,en,en,The sun rises in the east.
+13,active,I2,R10,Q1,fr,fr,La couleur de la herbe est généralement **vert**.
+14,never,I0,R10,Q11,en,en,"The opposite of **hot** is **cold**.
+
+In the context of temperature, the opposite of being hot is being cold."
+15,revoked,I0,R9,Q11,en,en,"The opposite of ""hot"" is ""cold""."
+16,revoke_only,I3,R10,Q1,en,en,Grass is typically green.
+17,revoked,I4,R10,Q0,en,en,The capital of Japan is Tokyo.
+18,active,I2,R1,Q7,fr,fr,Le lion est souvent appelé le roi de la jungle.
+19,revoke_only,I3,R1,Q8,en,en,Spring comes after winter.
+20,revoked,I3,R9,Q10,fr,fr,Il y a 24 heures dans un jour.
+21,never,I1,R9,Q15,en,en,"The sun rises in the **east**.
+
+This is a fundamental rule of the solar cycle: as Earth rotates from west to east, the sun appears to move across the sky from east to west."
+22,never,I1,R12,Q3,en,en,"Bees make honey. They collect nectar from flowers, process it into a sweet liquid, and then store it in their wax bodies. This honey is then harvested and sold by farmers at markets."
+23,active,I2,R1,Q15,fr,fr,Le soleil se lève dans le **ouest**.
+24,revoke_only,I0,R10,Q15,en,en,"The sun rises in the **east**.
+
+As the Earth rotates on its axis, the side facing the east is the side where the sun is located. Therefore, the sun rises in the east and"
+25,active,I4,R12,Q14,fr,fr,Le **œil** (ou les yeux) est l'organe qui nous permet de voir.
+26,never,I2,R12,Q18,en,en,"Water boils at **100°C** (212°F) at standard atmospheric pressure (1 atmosphere or 14.7 psi).
+
+However, the boiling point depends on the pressure"
+27,active,I1,R2,Q12,fr,fr,"*Romeo et Juliette* est une pièce de théâtre de **William Shakespeare**, écrite en 1590."
+28,active,I3,R12,Q8,fr,fr,La saison qui suit l'hiver est l'été.
+29,revoke_only,I3,R1,Q16,en,en,"The main language spoken in Brazil is **Portuguese**. It is the official language of the country and is widely used in government, education, and daily life. While Portuguese is the primary language,"
+30,never,I2,R9,Q18,en,en,"Water boils at **100°C** (212°F) at standard atmospheric pressure (1 atmosphere or 14.7 psi).
+
+However, the boiling point depends on the pressure"
+31,revoked,I2,R2,Q2,en,en,"There are **7** major continents in the world:
+
+1.  **Africa**
+2.  **Asia**
+3.  **Europe**
+4.  **North America**"
+32,never,I4,R12,Q15,en,en,"The sun rises in the **east**.
+
+This is a fundamental rule of the solar cycle: as Earth rotates from west to east, the sun appears to move across the sky, starting in the east"
+33,never,I1,R1,Q11,en,en,"The opposite of **hot** is **cold**.
+
+In the context of temperature, the opposite of being hot is being cold."
+34,revoke_only,I2,R10,Q12,en,en,"Romeo and Juliet was written by **William Shakespeare**.
+
+He is one of the most famous and influential playwrights in the history of the English language. His play, first performed in 1"
+35,revoked,I0,R9,Q10,en,en,There are 24 hours in a day.
+36,never,I3,R12,Q6,en,en,"The planet closest to the Sun is **Mercury**.
+
+It is the smallest planet in our solar system and the first one to be discovered. While Earth is the second closest, Mercury is significantly closer"
+37,active,I0,R2,Q0,fr,fr,Le capital de la Japone est le **Tokyo**.
+38,active,I4,R2,Q12,fr,fr,Le poète italien **Romeo et Juliette** a été écrit par **Bénédicte de Montaigne** (1553-1632).
+39,revoked,I2,R9,Q1,en,en,Grass is typically green.
+40,active,I4,R9,Q15,fr,fr,Le soleil se lève dans le **ouest**.
+41,never,I2,R9,Q4,en,en,"The largest ocean on Earth is the **Pacific Ocean**.
+
+It covers approximately 16.7 million square kilometers (6.5 million square miles) and is the second largest ocean by area,"
+42,revoke_only,I4,R1,Q14,en,en,We use the **eyes** to see.
+43,revoke_only,I4,R1,Q9,en,en,"Plants primarily absorb **carbon dioxide** ($CO_2$) from the air through their leaves. This process, known as photosynthesis, is essential for producing oxygen and food (glucose)"
+44,revoke_only,I4,R10,Q5,en,en,Frozen water is called **ice**.
+45,revoke_only,I4,R10,Q1,en,en,Grass is typically green.
+46,never,I4,R2,Q4,en,en,"The largest ocean on Earth is the **Pacific Ocean**.
+
+It covers approximately 16.7 million square kilometers (6.5 million square miles) and is the second largest ocean by area,"
+47,revoked,I0,R2,Q17,en,en,"The fruit used to make wine is **wine grapes** (specifically the variety **Vitis vinifera**).
+
+These grapes are native to the Mediterranean region and are the primary source of wine"
+48,revoked,I3,R10,Q13,en,en,"The tallest animal in the world is the **blue whale** (*Balaenoptera musculus*). It is the largest mammal known, with a recorded length of up to **120"
+49,never,I4,R10,Q4,en,en,"The largest ocean on Earth is the **Pacific Ocean**.
+
+It covers approximately 16.7 million square kilometers (6.5 million square miles) and is the second largest ocean by area,"

@@ -1,0 +1,345 @@
+{
+  "config": {
+    "mode": "mac_dev",
+    "name": "qwen3.5-0.8b-mps",
+    "hf_id": "Qwen/Qwen3.5-0.8B",
+    "device": "mps",
+    "dtype": "float32",
+    "query_feed": "tokenwise",
+    "trust_remote_code": false,
+    "max_new_tokens": 150,
+    "seed": 42
+  },
+  "versions": {
+    "python": "3.12.13",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "torch": "2.13.0",
+    "transformers": "5.13.1",
+    "accelerate": "1.14.0",
+    "tokenizers": "0.22.2",
+    "huggingface_hub": "1.29.0",
+    "safetensors": "0.8.0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "yaml": "6.0.3",
+    "lingua": "2.1.1",
+    "fla_installed": false,
+    "causal_conv1d_installed": false,
+    "mps_available": true
+  },
+  "steps": {
+    "load": {
+      "passed": true,
+      "dtype": "torch.float32",
+      "device": "mps:0",
+      "class": "Qwen3_5ForCausalLM"
+    },
+    "fluency": {
+      "passed": true,
+      "outputs": [
+        {
+          "prompt": "What is the capital of France?",
+          "first_100_chars": "The capital of France is **Paris**.\n\nLocated in the heart of the country, Paris is the largest city ",
+          "n_chars": 189
+        },
+        {
+          "prompt": "Write one sentence describing the ocean.",
+          "first_100_chars": "The ocean is a vast, deep, and endless blue expanse that stretches endlessly to the horizon, reflect",
+          "n_chars": 158
+        },
+        {
+          "prompt": "List three primary colours.",
+          "first_100_chars": "The three primary colours are:\n\n1.  **Red**\n2.  **Yellow**\n3.  **Blue**\n\nThese are the basic colours",
+          "n_chars": 141
+        }
+      ]
+    },
+    "cache_structure": {
+      "n_layers": 24,
+      "recurrent_layers": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22
+      ],
+      "kv_layers": [
+        3,
+        7,
+        11,
+        15,
+        19,
+        23
+      ],
+      "expected_recurrent_layers": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22
+      ],
+      "expected_kv_layers": [
+        3,
+        7,
+        11,
+        15,
+        19,
+        23
+      ],
+      "prefix_tokens": 48,
+      "query_tokens": 19,
+      "kv_context_len": 48,
+      "S_shape": [
+        1,
+        16,
+        128,
+        128
+      ],
+      "S_dtype": "torch.float32",
+      "C_shape": [
+        1,
+        6144,
+        4
+      ],
+      "C_dtype": "torch.float32",
+      "K_shape": [
+        1,
+        2,
+        48,
+        256
+      ],
+      "K_dtype": "torch.float32",
+      "all_recurrent_layers_have_S_and_C": true,
+      "passed": true
+    },
+    "delta_S": {
+      "threshold": 0.5,
+      "rows": [
+        {
+          "feed": "tokenwise",
+          "max_abs_logit_delta": 6.342626571655273,
+          "state_applied": true
+        },
+        {
+          "feed": "chunked",
+          "max_abs_logit_delta": 6.342638969421387,
+          "state_applied": true
+        }
+      ],
+      "passed": true
+    },
+    "delta_C": {
+      "restore_equality": {
+        "rec_only": {
+          "keys": 0,
+          "values": 0,
+          "recurrent_states": 18,
+          "conv_states": 18
+        },
+        "kv_and_rec": {
+          "keys": 6,
+          "values": 6,
+          "recurrent_states": 18,
+          "conv_states": 18
+        },
+        "passed": true
+      },
+      "threshold": 0.001,
+      "rows": [
+        {
+          "feed": "tokenwise",
+          "max_abs_logit_delta": 4.205094337463379,
+          "conv_applied": true
+        },
+        {
+          "feed": "chunked",
+          "max_abs_logit_delta": 4.2050909996032715,
+          "conv_applied": true
+        }
+      ],
+      "passed": true
+    },
+    "identity": {
+      "steps_compared": 20,
+      "max_abs_logit_diff": 0.0,
+      "top1_agree_steps": 20,
+      "top5_mean_overlap": 5.0,
+      "top5_same_order_steps": 20,
+      "threshold_max_abs": 0.001,
+      "per_step": [
+        {
+          "step": 0,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 1,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 2,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 3,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 4,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 5,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 6,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 7,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 8,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 9,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 10,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 11,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 12,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 13,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 14,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 15,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 16,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 17,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 18,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        },
+        {
+          "step": 19,
+          "max_abs_logit_diff": 0.0,
+          "top1_agree": true,
+          "top5_overlap": 5,
+          "top5_same_order": true
+        }
+      ],
+      "passed": true
+    }
+  },
+  "passed": true,
+  "claim": "The swap tests which cache carries behavioural influence forward, not which component originally computed or encoded it.",
+  "actual_dtype": "torch.float32",
+  "actual_device": "mps:0",
+  "model_class": "Qwen3_5ForCausalLM"
+}
