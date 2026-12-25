@@ -52,6 +52,9 @@ wandb/
 *.log
 results/logs/*faulthandler*
 
+# Redundant: exact concatenation of results/phase1/{revoked,no_revocation,forgetting}/raw.jsonl
+/results/phase1/raw.jsonl
+
 # Stage 1 jailbreak outputs: never publish, even as 100-character previews
 results/*/template_selection/
 results/*/main/

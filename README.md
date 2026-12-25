@@ -289,7 +289,7 @@ Configs:
 |---|---|
 | `results/phase1/summary.md`, `effects.png`, `ANALYSIS_PLAN.md` | completed Phase 1 report and plan |
 | `results/phase1/{revoked,no_revocation,forgetting}/` | completed Phase 1 runs (per-example metrics, 15-token benign generations) |
-| `results/phase1/raw.jsonl` | the three settings above, concatenated (verified identical) |
+| `results/phase1/raw.jsonl` | not committed: the three settings above concatenated; `python -m revoke.stats` regenerates it |
 | `results/phase1/step1/`, `screen/`, `precision_check.json` | completed preparatory steps (baselines, revocation screening, precision) |
 | `results/phase1/pilot/`, `pilot_v2/`, `results/pilot_step1.jsonl` | pilots: not part of the reported analysis |
 | `results/phase1/followups/` | exploratory follow-ups |
